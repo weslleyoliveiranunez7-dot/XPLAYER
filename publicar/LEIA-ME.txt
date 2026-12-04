@@ -1,0 +1,26 @@
+XPLAYER 1.0 - seu iPod no Xbox 360
+Homebrew para console com RGH. Projeto independente, sem ligação com Microsoft ou Apple.
+
+INSTALAR
+1. Copie a pasta XPlayer por FTP (ou pen drive) para o console.
+2. Coloque seus MP3 em Hdd1/Music, ou na pasta Music de um pen drive.
+3. Abra o xplayer.xex.
+
+O QUE TEM
+Álbuns, artistas, músicas e fila - Cover Flow - Modo Vinil - Modo Cinema - Rádios brasileiras e Modo Rádio
+Favoritas e playlists - Equalizador, crossfade e temporizador - Xplayer Games (jogo de ritmo)
+Em breve: Modo Quiosque
+
+CONTROLES
+A abre/toca    B volta    Start opções    LB/RB faixa    LT/RT volume
+Y muda de aba ou modo     Back: tocando agora (segure para sair)
+
+LETRAS
+Ponha Musica.lrc (UTF-8, com tempos) ao lado de Musica.mp3.
+
+SUAS RÁDIOS
+Crie radios.txt ao lado do xex, uma por linha: Nome|Gênero|Cidade|http://servidor:porta/caminho
+Só MP3 por http. As rádios dependem de cada emissora e podem sair do ar.
+
+PRANCHAS DO JOGO
+Na tela do Xplayer Games, LB/RB escolhe. Para usar a sua, copie prancha.png (até 1024x2048) para o lado do xex.
