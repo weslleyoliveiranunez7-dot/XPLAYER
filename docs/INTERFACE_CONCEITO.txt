@@ -1,0 +1,262 @@
+XBOX 360 — INTERFACE MUSICAL PREMIUM
+Documento de conceito, experiência e especificação visual (escrito pelo usuário)
+Versão: 1.0 | Plataforma-alvo: Xbox 360 | Formato: 16:9, televisão | Navegação: controle Xbox 360
+
+============================================================
+01. VISÃO GERAL
+============================================================
+Criar uma experiência musical premium para Xbox 360 inspirada no iPod Classic, no Cover Flow e em toca-discos de
+vinil, com acabamento visual contemporâneo. Deve parecer um produto completo, fluido e sofisticado, não apenas um
+menu de reprodução.
+
+Identidade: simplicidade de navegação do iPod Classic; organização visual de capas e lombadas do Cover Flow;
+atmosfera imersiva de player de cinema; experiência tátil e visual de toca-discos de vinil; tipografia limpa,
+animações suaves, transparências discretas e feedback imediato.
+
+Respeitar as limitações e a linguagem do Xbox 360: leitura a distância, textos grandes, navegação por
+direcional/analógico, botões A/B/X/Y, LB/RB e gatilhos.
+Princípio central: cada tela deve ser bonita em uma televisão, mas rápida e fácil de usar pelo controle.
+
+============================================================
+02. DIREÇÃO DE ARTE
+============================================================
+ESTILO: premium, minimalista, nostálgico e moderno.
+
+PALETA SUGERIDA:
+- Preto profundo: #090A0D
+- Grafite: #171A20
+- Cinza de interface: #292E38
+- Branco suave: #F4F5F7
+- Cinza secundário: #A7ADB8
+- Azul de destaque: #36A9E8
+- Azul claro de seleção: #75CCF5
+- Cor de destaque adaptável: extraída da capa do álbum atual (mantendo contraste para leitura).
+
+MATERIAIS E EFEITOS:
+- Painéis com transparência moderada e desfoque simulado quando possível.
+- Bordas finas e discretas. Sombras suaves, sem excesso de brilho.
+- Reflexos leves no vinil e no braço do toca-discos.
+- Animações com aceleração e desaceleração naturais.
+- Texturas discretas de papel, plástico e sulcos de vinil.
+- Evitar excesso de elementos, gradientes fortes e efeitos que prejudiquem a leitura.
+
+TIPOGRAFIA: sem serifa, moderna, legível à distância. Títulos com peso médio ou semibold; informações secundárias
+menores, mas sempre legíveis na TV.
+
+============================================================
+03. ESTRUTURA PRINCIPAL — MODO IPOD
+============================================================
+A tela inicial lembra um iPod Classic ampliado para televisão.
+
+LAYOUT: cabeçalho superior com nome da seção; área de navegação principal à esquerda ou central; painel de prévia
+à direita; mini player persistente na parte inferior; indicador de bateria/estado do sistema só se fizer sentido
+para o tema; relógio opcional, pequeno e discreto.
+
+MENU PRINCIPAL: 1 Música, 2 Reproduzindo agora, 3 Cover Flow, 4 Álbuns, 5 Artistas, 6 Músicas, 7 Playlists,
+8 Gêneros, 9 Favoritas, 10 Adicionadas recentemente, 11 Configurações.
+
+COMPORTAMENTO:
+- Item selecionado recebe uma faixa azul elegante e animação curta.
+- A prévia à direita muda conforme o item selecionado.
+- Navegação vertical percorre os itens; a horizontal entra na seção ou altera o painel, conforme o contexto.
+- A/B confirmam ou retornam. B volta um nível sem interromper a música.
+- O player continua acessível em todas as seções.
+
+PAINEL DE PRÉVIA: ícone ou arte da seção, quantidade de itens e descrição curta. Em "Reproduzindo agora": capa,
+título, artista e progresso.
+
+============================================================
+04. BIBLIOTECA — ÁLBUNS E CAIXAS DE VINIS
+============================================================
+Os álbuns aparecem como uma coleção física de discos.
+
+VISUALIZAÇÃO EM CAIXAS: cada álbum em uma caixa ou capa de vinil individual; capas quadradas com cantos
+discretamente arredondados; sombra curta; nome do álbum e artista abaixo da capa; ao selecionar, a caixa aumenta
+levemente e mostra informações adicionais; espaçamento regular e alinhamento consistente.
+
+ORGANIZAÇÃO: Álbuns, Artistas, Singles, EPs, Playlists, Favoritas, Adicionados recentemente, Reproduzidos
+recentemente.
+ORDENAÇÃO: Nome, Artista, Ano, Mais recentes, Mais reproduzidos, Ordem personalizada.
+FILTROS: Todos, Favoritos, Baixados/localmente disponíveis, Por artista, Por gênero, Por ano.
+
+INTERAÇÃO: A abre o álbum. X abre o menu de opções. Y alterna o modo de visualização, quando disponível. LB/RB
+percorrem páginas ou grupos. Segurar A pode abrir ações rápidas, se o sistema suportar.
+
+MENU DE ÁLBUM: Reproduzir álbum, Reproduzir aleatoriamente, Adicionar à fila, Adicionar aos favoritos, Ver artista,
+Ver músicas, Informações do álbum.
+
+DETALHE DO ÁLBUM: capa grande, título, artista, ano, quantidade de faixas e lista de músicas. Faixa selecionada
+destacada. A reprodução começa sem transições bruscas.
+
+============================================================
+05. COVER FLOW
+============================================================
+APARÊNCIA: capa selecionada no centro, maior; capas vizinhas inclinadas em perspectiva nos dois lados; fundo escuro
+com cor ambiente baseada na capa selecionada; reflexo opcional e discreto abaixo das capas; título e artista na
+parte inferior; movimento horizontal fluido.
+
+CONTROLES: direcional esquerdo/direito navega entre capas; A abre o álbum; B volta; Y alterna Cover Flow e grade;
+X opções do álbum.
+
+ANIMAÇÃO: ao trocar de álbum, a capa central desliza para o lado e a próxima assume o centro. Evitar giros rápidos
+ou movimentos exagerados.
+
+============================================================
+06. MODO CINEMA
+============================================================
+Tela de reprodução imersiva, baseada na referência de wallpaper com a capa e o nome da música.
+
+COMPOSIÇÃO: wallpaper em tela cheia, de preferência relacionado à capa; fundo levemente escurecido; capa menor no
+canto inferior esquerdo ou área lateral; nome da música em destaque; artista e álbum em segundo plano; barra de
+progresso fina e elegante; controles discretos embaixo; pequeno indicador de reprodução.
+
+ELEMENTOS: capa, título, artista, álbum, tempo atual e duração, barra de progresso, Play/Pause, anterior/próxima,
+volume quando disponível.
+
+COMPORTAMENTO: ao iniciar a música os controles aparecem por alguns segundos e depois diminuem a intensidade;
+qualquer botão de navegação revela os controles; o wallpaper pode ser a arte do álbum ou imagem do usuário; capa e
+texto mantêm contraste e posição consistentes; ao trocar de música, transição suave de capa e informações; o fundo
+não pisca nem muda de forma abrupta.
+
+OPÇÕES: usar capa como fundo; wallpaper personalizado; fundo desfocado; fundo escuro; mostrar/ocultar informações;
+intensidade da animação; mostrar/ocultar barra de progresso.
+
+============================================================
+07. MODO VINIL — EXPERIÊNCIA PRINCIPAL
+============================================================
+CENA: toca-discos centralizado em superfície escura e elegante; disco de vinil grande no centro; capa/etiqueta do
+álbum no centro do disco; sulcos circulares visíveis; reflexo suave que acompanha a rotação; braço do toca-discos
+ao lado do disco; sombra realista sob o disco; informações da música em área inferior ou lateral.
+
+DISCO: gira continuamente durante a reprodução; etiqueta central mostra a arte do álbum (ou versão adaptada);
+sulcos alinhados e acompanhando o giro; velocidade visual estável e suave; ao pausar, desacelera naturalmente até
+parar; ao dar Play, retoma com aceleração curta e suave.
+
+BRAÇO DO TOCA-DISCOS: apoiado na região externa do disco durante a reprodução; ao pausar, levanta e retorna à
+posição de descanso; ao dar Play, move-se até a posição de reprodução e então o disco começa a girar; animação
+elegante, sem movimentos bruscos; não cobre a capa central nem os controles.
+IMPORTANTE: a expressão "cabo do vinil" da referência deve ser representada como o braço do toca-discos, com haste
+e cabeça de leitura. O movimento comunica claramente os estados Play e Pause.
+
+ESTADOS: 1 PRONTO (disco parado, braço em descanso); 2 INICIANDO (braço se posiciona, disco começa a girar);
+3 TOCANDO (disco girando, braço apoiado); 4 PAUSANDO (disco desacelera, braço levanta); 5 PAUSADO (disco parado,
+braço em descanso); 6 CARREGANDO (indicador discreto sem congelar a interface).
+
+CONTROLES: A Play/Pause; X opções da faixa; Y alternar visualização do toca-discos; LB faixa anterior; RB próxima;
+direcional navega entre controles; B sai do Modo Vinil.
+INFORMAÇÕES: título, artista, álbum, ano (se disponível), progresso, duração, estado (Tocando/Pausado).
+
+DETALHES PREMIUM: pequeno brilho no vinil, sem exagero; rotação contínua e estável; transição suave ao trocar de
+álbum; etiqueta central muda com a faixa/álbum; cor de iluminação acompanha a paleta da capa; interface legível
+mesmo com o disco em movimento.
+
+============================================================
+08. MINI PLAYER PERSISTENTE
+============================================================
+Visível nas telas de biblioteca e navegação, sem ocupar espaço excessivo.
+MOSTRAR: miniatura da capa, nome da música, artista, Play/Pause, anterior/próxima, progresso simplificado.
+INTERAÇÃO: A abre "Reproduzindo agora"; X abre opções rápidas; B não interrompe a reprodução; trocar de seção não
+reinicia a música.
+
+============================================================
+09. FILA DE REPRODUÇÃO
+============================================================
+Tela para ver e organizar as próximas músicas: música atual, próximas faixas, reordenar, remover da fila, limpar
+fila, adicionar música ou álbum, reproduzir a seguir, reproduzir depois.
+A fila mantém a ordem escolhida e não é apagada ao alternar entre Cinema, Vinil e biblioteca.
+
+============================================================
+10. PLAYLISTS E FAVORITAS
+============================================================
+PLAYLISTS: criar, renomear, adicionar/remover músicas, reproduzir, aleatório, ordenar, exibir capa ou mosaico.
+FAVORITAS: marcar/desmarcar música; acesso rápido pelo menu principal; exibir músicas e álbuns favoritos; manter
+o estado entre sessões, quando houver armazenamento.
+
+============================================================
+11. CONFIGURAÇÕES
+============================================================
+APARÊNCIA: tema escuro / claro / automático; cor de destaque; transparência dos painéis; tamanho dos textos;
+intensidade das animações.
+MODOS DE REPRODUÇÃO: padrão, Cinema, Vinil; abrir sempre no último modo usado.
+REPRODUÇÃO: aleatório; repetir faixa / álbum / fila; crossfade se suportado; retomar reprodução anterior.
+MODO VINIL: rotação do disco; animação do braço; reflexo do disco; velocidade visual normal ou reduzida;
+iluminação ambiente.
+MODO CINEMA: wallpaper do álbum; wallpaper personalizado; fundo desfocado; ocultar controles automaticamente;
+mostrar informações da faixa.
+ACESSIBILIDADE: alto contraste; textos maiores; reduzir animações; indicadores visuais claros; navegação
+consistente.
+BIBLIOTECA: atualizar; reorganizar capas; ver músicas sem capa; gerenciar arquivos disponíveis.
+
+============================================================
+12. MAPA DE NAVEGAÇÃO
+============================================================
+INÍCIO
+ +- Música
+ |   +- Playlists, Artistas, Álbuns, Músicas, Gêneros, Favoritas, Adicionadas recentemente, Cover Flow
+ +- Reproduzindo agora
+ |   +- Modo padrão, Modo Cinema, Modo Vinil, Fila de reprodução
+ +- Configurações
+     +- Aparência, Reprodução, Modo Cinema, Modo Vinil, Acessibilidade, Biblioteca
+
+============================================================
+13. MAPA DE CONTROLES — XBOX 360
+============================================================
+A confirmar/abrir/Play-Pause conforme a tela. B voltar ou fechar. X opções/ações rápidas/menu contextual.
+Y alternar visualização ou recursos secundários. Direcional/analógico navega. LB faixa ou página anterior.
+RB próxima faixa ou página. LT/RT busca na faixa ou ajuste contextual. Start menu de opções gerais.
+Back atalho para "Reproduzindo agora" ou retorno contextual.
+REGRAS: não atribuir ações diferentes ao mesmo botão na mesma tela; mostrar dica de controle quando a ação não for
+óbvia; navegação sem mouse/teclado; seleção visível em qualquer fundo; nenhuma animação bloqueia comandos por muito
+tempo.
+
+============================================================
+14. TRANSIÇÕES E ANIMAÇÕES
+============================================================
+Entrada de painel: fade + deslocamento curto. Seleção: realce e pequena ampliação. Troca de seção: transição
+lateral suave. Abertura de álbum: capa cresce e revela as faixas. Troca de faixa: atualização gradual de capa e
+textos.
+DESEMPENHO: animações leves; evitar partículas em excesso e vídeos de fundo pesados; reduzir efeitos simultâneos;
+permitir desligar/reduzir animações; resposta imediata aos comandos.
+
+============================================================
+15. ESTADOS, ERROS E FEEDBACK
+============================================================
+SEM MÚSICAS: "Sua biblioteca está vazia" e orientar a adicionar músicas.
+SEM CAPA: arte padrão coerente com o tema, sem espaços vazios.
+ARQUIVO INDISPONÍVEL: informar que a faixa não pode ser reproduzida e oferecer voltar à biblioteca.
+CARREGAMENTO: indicador discreto, navegação disponível sempre que possível.
+FALHA DE ÁUDIO: mensagem clara, sem travar a interface.
+
+============================================================
+16. REQUISITOS DE EXPERIÊNCIA NO XBOX 360
+============================================================
+- Projetada primeiro para TV 16:9. Elementos importantes dentro da margem segura.
+- Textos legíveis a alguns metros. Navegação completa pelo controle, sem toque/mouse/teclado.
+- Foco visual consistente. Evitar excesso de informação por tela.
+- Preservar a reprodução ao trocar de modo ou seção, quando tecnicamente possível.
+- Considerar memória, processamento e recursos gráficos limitados.
+- Não presumir suporte a serviços, codecs, armazenamento ou APIs sem verificar a implementação real.
+Separar a aparência da interface das funções de áudio: Play, Pause, busca, fila, biblioteca e persistência devem
+estar ligados ao mecanismo de áudio real.
+
+============================================================
+17. PRIORIDADES DE IMPLEMENTAÇÃO
+============================================================
+FASE 1 — BASE: estrutura principal, navegação pelo controle, biblioteca de músicas, álbuns e artistas, mini player,
+reprodução básica.
+FASE 2 — IDENTIDADE VISUAL: tema Premium, capas e caixas de vinis, Cover Flow, transições e animações, menu de
+configurações.
+FASE 3 — EXPERIÊNCIAS: Modo Cinema, Modo Vinil, animação do disco, movimento do braço, fila de reprodução.
+FASE 4 — REFINAMENTO: favoritas e playlists, wallpaper personalizado, acessibilidade, otimização, testes em
+diferentes resoluções e distâncias.
+
+============================================================
+18. RESULTADO DESEJADO
+============================================================
+Um sistema musical premium feito para Xbox 360: nostálgico na navegação, atual no acabamento, marcante durante a
+reprodução. O usuário deve poder: navegar como em um iPod; explorar álbuns em Cover Flow; ver músicas em caixas de
+vinis; ouvir em tela Cinema com wallpaper, capa e informações; usar um toca-discos animado no Modo Vinil; pausar e
+dar Play com animações do disco e do braço; controlar tudo pelo controle; personalizar aparência e comportamento.
+
+NOME CONCEITUAL: XBOX 360 — CLASSIC MUSIC EXPERIENCE
+ASSINATURA VISUAL: "Clássico na essência. Premium em cada detalhe."

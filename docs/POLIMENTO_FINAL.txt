@@ -1,0 +1,119 @@
+XPLAYER - POLIMENTO FINAL
+(Atualizado a cada etapa. Se acabar os tokens, passe este zip para outra IA continuar.)
+
+REGRA: existe UM zip só (xplayer-polimento.zip). A cada etapa os arquivos novos/alterados
+são somados nele, no mesmo lugar. Não se cria zip novo. Copiar por cima do projeto.
+
+LEGENDA: [ ] falta | [x] feito
+
+=== MAPA DOS ARQUIVOS (onde cada coisa mora) ===
+modelos/mundo/   world.h  -> mundo aberto, casas (world_house, world_enter_house,
+                             world_exit_house, world_draw_inside, world_solid)
+                 garage.h -> garagem e carro (garage_open, garage_drive, gdoor_*,
+                             draw_garage_shell, world_car_blocked)
+modelos/lojas/   loja.h, shop.c, shop.h, shop_models.h -> lojas e modelos
+modelos/kart/    switch_kart.h (KART RACE), switch_hub.h (Switch do quarto)
+modelos/quarto/  room.h, room_annex.h -> quarto e anexo/assistência (portas)
+audio/           sfx.c -> sons e música do quarto, chuva (ruído), trovão
+nucleo/          app.c (loop principal, controles), room.c (quarto, desenha tudo)
+
+=== ETAPA 1 - SAIR DA CASA / CARRO / GARAGEM (feita, falta testar no console) ===
+[x] Garagem a pé: andar até o portão (de frente, perto) sai para a rua se ele estiver aberto
+[x] Portão: apertar A olhando para ele abre/fecha à mão (antes só abria com o carro pronto)
+[x] Carro: parado na rua (segurar Início até parar), Início desce do carro, de qualquer lado livre
+[x] Carro parado na rua bloqueia o jogador; A perto dele (de frente) entra de novo
+[x] Voltar para casa / menu pelo mundo: o carro volta sozinho para a garagem e o portão fecha
+[x] Sair de casa dos moradores: se o ponto de saída estiver bloqueado, afasta até achar lugar livre
+[ ] TESTAR no console: garagem a pé, portão, dirigir, descer, entrar de novo, sair das casas
+    (compila limpo no PC com -Wall -Wextra -Werror; teste real é seu)
+
+COMO TESTAR (Etapa 1):
+ - Garagem (nível 7): ande até o portão olhando para ele; A abre. Com ele aberto, é só andar para sair.
+ - Dirigir: carro pronto e ligado, olhe para ele e aperte Esquerda (como antes). Para descer na rua:
+   pare o carro (segure Início) e aperte Início. Perto do carro, de frente, A entra de novo.
+ - Pausa do mundo: "Voltar para casa" leva o carro de volta para a garagem.
+ - Se algo falhar, mande o xplayer.log e diga qual passo.
+
+=== ETAPA 2 - VISUAL: VER POR DENTRO + PORTAS (feita, falta testar no console) ===
+[x] Portas invisíveis (quarto -> assistência, anexo -> garagem): o teste de "o vão aparece na tela?" errava quando
+    um canto do vão ficava atrás da câmera (perto da porta). Agora conta como visível. (room.c door_visible, garage.h gdoor_visible)
+[x] Garagem vista de fora (rua/lados): móveis e carro saíam DEPOIS das paredes e apareciam por cima delas.
+    Agora saem antes, e paredes/teto cobrem. Olhando pelo portão aberto continua mostrando o interior. (garage.h garage_draw_world)
+[x] Carro visto de fora: painel, bancos, volante e rádio saíam depois da lataria e apareciam através de portas e teto.
+    Agora saem antes (de fora) e depois (dentro do carro). Rodas do lado oposto também saem antes. (garage.h obj_car)
+[ ] Casas dos moradores no mundo: lendo o código não achei erro de ordem no desenho; se AINDA aparecer "por dentro",
+    mande um print e diga de onde olhava (rua, perto do telhado, etc.)
+[ ] TESTAR no console: portas do quarto/anexo/garagem de perto e de longe; garagem e carro vistos da rua e de lado
+    (compila limpo no PC com -Wall -Wextra -Werror)
+
+=== ETAPA 3 - CONTROLES (feita, falta testar no console) ===
+[x] KART: RT acelera, LT freia/ré (Cima/Baixo e analógico continuam funcionando; vira com Esq/Dir, LB/RB ou analógico)
+[x] CARRO no mundo/garagem (jogo principal): RT acelera, LT freia/ré (analógico e D-pad continuam)
+[x] Textos de ajuda na tela atualizados (kart e carro)
+[ ] TESTAR no console. Se "direção" era outra coisa (ex.: virar no RT), me diga que ajusto.
+    Alterados: room.h (campo gas), app.c (lê RT/LT segurados), switch_kart.h, switch_hub.h, garage.h
+
+=== ETAPA 4 - ÁUDIO (feita, falta testar no console) ===
+[x] Chiado de vez em quando: era a CHUVA automática (ruído branco) que entra e sai sozinha (2 min chuva / 3 min sem).
+    Agora: chuva mais grave e mais baixa (menos agudo), entra/sai em ~3 s (antes 1 s) e chove menos
+    (75 s de chuva / 4 min sem). Alterados: audio/sfx.c (rain), nucleo/room.c (rain_t)
+[ ] TESTAR no console. Para sem chuva de vez: no quarto, mirar o objeto do clima e apertar A até "Clima: sem chuva".
+    Se o chiado continuar COM sol, anote quando acontece (tocando música? rádio? TV? mundo?) e me diga.
+
+=== ETAPA 5 - MUNDO (em andamento) ===
+[ ] Mundo todo bugado: revisar geral (falta: diga o que está bugado, ex. print/onde; nada achado só lendo o código)
+[x] Frente da casa do mundo (casas dos moradores): caminho de lajotas, degrau, tapete na cor da loja, venezianas, peitoris,
+    canteiros com flores, maçaneta, número e lampião (acende à noite). Só decoração rente à parede: colisão não mudou.
+    Alterado: modelos/mundo/world.h (world_front, chamada no fim de world_house). Falta testar no console.
+[x] Mundo: marcado como resolvido por você
+[x] Lojas do mundo: placa de bandeira com desenho por tipo (carro/conserto/compra), objetos na frente de cada tipo
+    (pneus, bancada, balança), chaminé, cantoneiras e rodapé de pedra. Alterado: modelos/mundo/world.h
+[x] Nossa loja (terreno/barraca): lajotas, vasos, lousa de preços, luzinhas, frente e tampo do balcão. Alterado: modelos/lojas/loja.h
+    (lj_b 256 -> 384 caixas)
+[x] Nossa casa por fora (garagem vista da rua): pilares, batentes e viga do portão, beiral, lampiões, número, soleira,
+    canteiros e caixa de correio. Alterado: modelos/mundo/garage.h (garage_facade)
+[ ] TESTAR no console: lojas do mundo, nossa loja nos 5 níveis, fachada da garagem de longe e de perto
+
+=== ETAPA 6 - POLIMENTO FINAL ===
+[x] Corrigir outros bugs que aparecerem: revisão estática dos arquivos novos (sem erro achado); bugs reais só aparecem no teste do console
+[x] Teste geral e ajustes finais: feito o que dá sem console. FALTA: você copiar o zip, compilar e testar as etapas 1 a 5
+
+--- HISTÓRICO ---
+- Lista criada. Zip único criado com mapa e cópias dos arquivos de modelos.
+- Etapa 1 feita (sem teste no console): alterados modelos/mundo/world.h e modelos/mundo/garage.h.
+  Causa: a garagem era uma sala fechada a pé (sem saída pelo portão) e, na rua, não havia como descer
+  do carro (só dentro da garagem).
+- Etapa 2 feita (sem teste no console): alterados nucleo/room.c e modelos/mundo/garage.h.
+  Causa: sem z-buffer, a ordem de desenho decide tudo; interior/móveis saíam depois das paredes, e o teste das
+  portas errava de perto.
+- Etapa 3 feita (sem teste no console): RT acelera e LT freia no kart e no carro. Alterados room.h, app.c,
+  switch_kart.h, switch_hub.h, garage.h.
+- Etapa 4 feita (sem teste no console): chuva automática suavizada (era o chiado). Alterados audio/sfx.c e nucleo/room.c.
+  Próximo: Etapa 5 (mundo: frente da casa, lojas, modelos).
+- Etapa 5 parcial (sem teste no console): frente das casas do mundo feita em world.h. Etapa 4 conferida no código (ok).
+  Próximo: melhorar modelos das lojas (loja.h/shop_models.h) e do mundo, e revisar bugs que você apontar.
+- Etapa 5 completa (sem teste no console): lojas do mundo, nossa loja e fachada da nossa casa em world.h, loja.h e garage.h.
+- Etapa 6 encerrada: revisão estática. Projeto entregue; se algo falhar no console, mande o xplayer.log e diga a etapa.
+- v59 (final, sem teste no console): PC do anexo com área de trabalho moderna (papel de parede, ícones, janela de launcher, barra de
+  tarefas com iniciar/busca/bandeja/relógio, webcam) e teclado com teclas individuais (room_annex.h). Poço de modelos da rua
+  (6 tipos, 35 props com colisão) e 8 pedestres nas calçadas (world.h: wprop, prop_draw, ped_draw, world_street_life).
+  Encerrado. Se algo falhar: xplayer.log + etapa.
+- v60 (sem teste no console): SEMANA DO JOGO + FEIRA DO ROLO.
+  Semana: cada dia dura 3 min com o quarto aberto (shop.c: week_tick, salva no fim de xplayer da oficina; saves antigos começam na segunda).
+  Eventos: Seg entrega expressa (peça nova em metade do tempo), Ter aparelhos usados -15%, Qua vendas +10%, Qui peças novas -20%,
+  Sex vendas +15%, Sáb/Dom Feira do Rolo. Dia e semana aparecem no PC (cabeçalho) e no mundo (canto direito).
+  Peças: a bancada não compra mais tudo sozinha: cada A compra UMA peça nova (a primeira que falta). Ou vá à Feira do Rolo (mundo,
+  3 barracas em x -50..-45,5, z 39/47/55): peça usada a 45% (domingo 35%), 25% de vir ruim (domingo 15%), só sáb/dom; a peça boa vai
+  direto para o aparelho. Alterados: shop.c, shop.h, world.h (K_FEIRA, world_stall, WH_N 12->15; save do mundo continua compatível).
+- v61 (sem teste no console): MAPA AMPLIADO (~4x). Limites: x -100..-12,4 (era -56) e z +-120 (era 64). Ruas 1 e 2 e céu/grama/prédios
+  de fundo estendidos; 28 árvores e 16 postes (mesma fórmula, só mais índices; world_solid e draw_outdoors continuam iguais);
+  rua 3 (x -80..-76); praça com fonte (x -72..-56, z +-30); 76 casas decorativas (wdeco_get, K_DECO, sem loja, com colisão);
+  mais props e pedestres (12); minimapa com tudo. Alterados: garage.h, world.h.
+
+=== ETAPA 5 - MUNDO ABERTO MAIOR (feita, falta testar no console) ===
+[x] Mapa de 220x240 m para 200x400 m (x -200..-12, z +-200). Ruas 1/2/3 esticadas até z +-206
+[x] Rua 4 nova (x -140..-136), LAGO (x -131..-97, z +-34, bloqueia), FLORESTA a oeste (160 árvores, x -198..-152, com colisão)
+[x] Bairros: 248 casas decorativas (antes 76) nas ruas 1/2/3/4; árvores, postes e pedestres por todo o mapa; prédios de fundo e céu maiores
+[x] Minimapa reduzido (escala 1.0) com rua 4, lago e floresta. Alterados: garage.h, world.h
+[ ] TESTAR no console (FPS andando longe/dirigindo; casas e árvores só desenham a <60 m / <45 m)
+[x] v62b: saída a pé da garagem estava bloqueada (carro + caixas junto ao portão fechavam o corredor); caixas encolhidas em garage.h
